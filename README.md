@@ -48,22 +48,14 @@ I use this profile to track my progress, store coursework, and build small proje
 
 ## GitHub Stats
 
-<details>
-  <summary><h3>View Stats & Top Languages</h3></summary>
-  <br>
-  <p align="center">
-    <img alt="thiz34's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=thiz34&show_icons=true&count_private=true&locale=en&theme=tokyonight" height="180px"/>
-    <img alt="thiz34's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiz34&langs_count=6&layout=compact&locale=en&theme=tokyonight" height="180px"/>
-  </p>
-</details>
+<p align="center">
+  <img alt="thiz34's GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=thiz34&show_icons=true&count_private=true&locale=en&theme=tokyonight" height="180px"/>
+  <img alt="thiz34's Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=thiz34&langs_count=6&layout=compact&locale=en&theme=tokyonight" height="180px"/>
+</p>
 
-<details>
-  <summary><h3>Contribution Streak</h3></summary>
-  <br>
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiz34&theme=tokyonight&locale=en" alt="thiz34's Streak" />
-  </p>
-</details>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=thiz34&theme=tokyonight&locale=en" alt="thiz34's Streak" />
+</p>
 
 ---
 
